@@ -1,6 +1,7 @@
 User-agent: *
 Allow: /
-Disallow: /templates/
-Disallow: /components/
+Disallow: /assets/components/
+Disallow: /header.html
+Disallow: /footer.html
 
-Sitemap: https://emiformula.com/sitemap.xml
+Sitemap: https://subhora.in/sitemap.xml
